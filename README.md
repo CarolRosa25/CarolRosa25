@@ -2,15 +2,17 @@
 
 <div align="center">
 
-<a href="https://github.com/CarolRosa25">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=42&duration=3000&pause=1500&color=A970FF&center=true&vCenter=true&repeat=false&width=600&height=80&lines=Caroline+Rosa" alt="Caroline Rosa" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=900&size=55&duration=1&pause=999999&color=B57AFF&center=true&vCenter=true&width=750&height=100&lines=CAROLINE+ROSA" alt="Caroline Rosa" />
 
-### <span>DESENVOLVIMENTO DE SISTEMAS · SOFTWARE DEVELOPMENT</span>
+<h3 align="center">DESENVOLVIMENTO DE SISTEMAS</h3>
 
-<img src="https://img.shields.io/badge/TECHNOLOGY-INNOVATION-8A2BE2?style=for-the-badge&logo=github&logoColor=white" />
+<p>
+  <img src="https://img.shields.io/badge/TECHNOLOGY-INNOVATION-8A2BE2?style=for-the-badge&logo=github&logoColor=white" />
+</p>
 
 </div>
+
+---
 
 
 ---
