@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,50:7C3AED,100:C084FC&height=240&section=header&text=Caroline%20Rosa&fontSize=72&fontColor=FFFFFF&fontAlignY=38&font=Playfair+Display&desc=Desenvolvimento%20de%20Sistemas%20%C2%B7%20Futura%20Engenheira%20de%20Software&descSize=18&descAlignY=60&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,50:7C3AED,100:C084FC&height=240&section=header&text=Caroline%20Rosa&fontSize=80&fontColor=FFFFFF&fontAlignY=38&font=Cormorant+Garamond&desc=Desenvolvimento%20de%20Sistemas%20%C2%B7%20Futura%20Engenheira%20de%20Software&descSize=18&descAlignY=60&animation=fadeIn" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=1000&color=9333EA&center=true&vCenter=true&width=620&lines=Sistemas+Embarcados+%C2%B7+IoT+%C2%B7+Backend;Do+sensor+ao+dashboard%2C+do+c%C3%B3digo+ao+impacto;Transformando+conhecimento+em+solu%C3%A7%C3%B5es" alt="Typing SVG" />
 
@@ -17,9 +17,11 @@
 
 Olá! Sou **Caroline Rosa**, técnica em **Desenvolvimento de Sistemas pela Escola Técnica de Eletrônica Francisco Moreira da Costa (ETE FMC)** e futura graduanda em **Engenharia de Software pelo Inatel**.
 
-Minha trajetória une **software e hardware**: já construí desde aplicações web e jogos até sistemas embarcados que leem sensores no mundo real e transformam esses dados em alertas. Gosto de ver uma ideia funcionando de ponta a ponta, do microcontrolador ao dashboard.
+Minha trajetória une **eletrônica e software**: já construí desde aplicações web e jogos até sistemas embarcados que leem sensores do mundo real e transformam esses dados em alertas. Gosto de ver uma ideia funcionando de ponta a ponta, do microcontrolador ao dashboard.
 
-Estou sempre explorando novas ferramentas e buscando transformar conhecimento em projetos práticos.
+Participei da **Feira de Projetos da ETE FMC (PROJETE) de 2024 a 2026**, onde fui premiada nas categorias **Cidade Inteligente** e **Ceden**, e também do **Hackathon da ETE FMC 2026**, experiências que me ensinaram a trabalhar em equipe, resolver problemas sob pressão e apresentar soluções com clareza. Fora da sala de aula, atuei como **staff no Hacktown 2025**, cuidando da organização dos espaços de palestras e do atendimento aos palestrantes, e como **monitora de inglês**. Tenho inglês intermediário e já participei do **Start Engenharia do Inatel**, com atividade prática de acionamento e pneumática.
+
+Sou comunicativa, proativa e tenho facilidade para aprender. Estou sempre explorando novas ferramentas e transformando conhecimento em projetos práticos.
 
 ---
 
@@ -86,9 +88,11 @@ Sistema completo de **detecção e alerta de incêndio em tempo real**: sensores
 
 ## 🎯 Objetivos
 
-- Cursar **Engenharia de Software no Inatel**
-- Aprofundar-me em **IoT, sistemas embarcados e backend**
-- Seguir construindo projetos que unam software, hardware e impacto real
+Busco uma **oportunidade de estágio em Eletrônica e Desenvolvimento de Sistemas**, para aplicar o que aprendi na formação técnica, adquirir experiência no ambiente profissional e contribuir com soluções que gerem resultado para a empresa, sempre com dedicação, responsabilidade e proatividade.
+
+- 🚀 Conquistar meu primeiro estágio em **IoT, sistemas embarcados ou desenvolvimento de software**
+- 🎓 Cursar **Engenharia de Software no Inatel**
+- 🔗 Seguir construindo projetos que unam **hardware, software e impacto real**
 
 ---
 
