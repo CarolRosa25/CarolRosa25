@@ -45,7 +45,7 @@ Também desenvolvi projetos para a **Feira de Projetos da ETE FMC (PROJETE)** e 
 
 ## 🚀 Projetos em Destaque
 
-### 🔥 FireGuard — Sistema de Alerta de Incêndio com IoT
+### FireGuard — Sistema de Alerta de Incêndio com IoT
 
 Sistema completo de **detecção e alerta de incêndio em tempo real**: sensores conectados a um ESP32 monitoram o ambiente e, ao identificar risco, disparam **alertas automáticos no WhatsApp**, enquanto um dashboard web acompanha tudo ao vivo.
 
@@ -61,11 +61,11 @@ Sistema completo de **detecção e alerta de incêndio em tempo real**: sensores
 
 **Destaques**
 
-- 📡 **Firmware autônomo** — após a configuração inicial, o ESP32 opera apenas via Wi-Fi, sem depender de computador
-- 🔌 **API REST em Flask** que recebe as leituras dos sensores e as persiste em banco SQLite
-- 📊 **Dashboard em Streamlit** com atualização em tempo real, sem necessidade de recarregar a página
-- 💬 **Alertas via WhatsApp** com serviço Node.js dedicado (`whatsapp-web.js`) e página de envio de alertas de teste no dashboard
-- 🧩 **Arquitetura modular**, com firmware, API, dashboard e serviço de mensagens desacoplados
+- **Firmware autônomo** — após a configuração inicial, o ESP32 opera apenas via Wi-Fi, sem depender de computador
+- **API REST em Flask** que recebe as leituras dos sensores e as persiste em banco SQLite
+- **Dashboard em Streamlit** com atualização em tempo real, sem necessidade de recarregar a página
+- **Alertas via WhatsApp** com serviço Node.js dedicado (`whatsapp-web.js`) e página de envio de alertas de teste no dashboard
+- **Arquitetura modular**, com firmware, API, dashboard e serviço de mensagens desacoplados
 
 **Stack:** `C++` · `ESP32` · `Python` · `Flask` · `Streamlit` · `SQLite` · `Node.js`
 
@@ -75,10 +75,10 @@ Sistema completo de **detecção e alerta de incêndio em tempo real**: sensores
 
 | Área | O que desenvolvi | Tecnologias |
 |---|---|---|
-| 🌐 **Aplicações Web** | Aplicações com front-end e back-end integrados, consumo e criação de APIs | JavaScript · HTML · CSS · Node.js · Express |
-| 🔧 **Sistemas Embarcados** | Programação de microcontroladores com leitura de sensores e comunicação serial | C · STM32 · ESP32 |
-| 🎮 **Jogos Digitais** | Desenvolvimento de jogos com lógica de interação e mecânicas próprias | Unity · C# |
-| 🤖 **Inteligência Artificial** | Classificação de dados com Machine Learning | KNN · Python |
+| **Aplicações Web** | Aplicações com front-end e back-end integrados, consumo e criação de APIs | JavaScript · HTML · CSS · Node.js · Express |
+| **Sistemas Embarcados** | Programação de microcontroladores com leitura de sensores e comunicação serial | C · STM32 · ESP32 |
+| **Jogos Digitais** | Desenvolvimento de jogos com lógica de interação e mecânicas próprias | Unity · C# |
+| **Inteligência Artificial** | Classificação de dados com Machine Learning | KNN · Python |
 
 > 💡 *Em breve: links para os repositórios de cada projeto.*
 
