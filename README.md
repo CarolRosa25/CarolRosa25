@@ -71,7 +71,7 @@ Sistema completo de **detecção e alerta de incêndio em tempo real**: sensores
 
 ---
 
-### 🧪 Outros projetos e experiências
+### 👾 Outros projetos 
 
 | Área | O que desenvolvi | Tecnologias |
 |---|---|---|
@@ -79,8 +79,6 @@ Sistema completo de **detecção e alerta de incêndio em tempo real**: sensores
 | **Sistemas Embarcados** | Programação de microcontroladores com leitura de sensores e comunicação serial | C · STM32 · ESP32 |
 | **Jogos Digitais** | Desenvolvimento de jogos com lógica de interação e mecânicas próprias | Unity · C# |
 | **Inteligência Artificial** | Classificação de dados com Machine Learning | KNN · Python |
-
-> *Em breve: links para os repositórios de cada projeto.*
 
 ---
 
