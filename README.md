@@ -1,12 +1,15 @@
 
-<h1 align="center">Caroline Rosa</h1>
+<div align="center">
 
-<h3 align="center">Desenvolvimento de Sistemas | Tecnologia e Inovação</h3>
+# ✦ CAROLINE ROSA
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Software%20Development-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Technology-181717?style=for-the-badge&logo=github&logoColor=white" />
+### DESENVOLVIMENTO DE SISTEMAS · SOFTWARE DEVELOPMENT
+
+<p>
+  <img src="https://img.shields.io/badge/TECHNOLOGY-INNOVATION-0078D4?style=for-the-badge&logo=github&logoColor=white" />
 </p>
+
+</div>
 
 ---
 
@@ -40,18 +43,15 @@ C# • JavaScript • HTML • Node.js • APIs • React Native • Unity
 
 ## 📁 Projetos Desenvolvidos
 
-- [Projeto Prático – Loja de Roupas](https://github.com/CarolRosa25/ProjetoPratico_LojaRoupas)
-- [Projeto Integrador – Sistemas Embarcados](https://github.com/CarolRosa25/PI_SEB-LPR_1tri)
-- [DAPL – Jogo Web](https://github.com/CarolRosa25/DAPL_2k26_WEB_JOGO)
-- [LPR 2026 – Linguagem de Programação](https://github.com/CarolRosa25/LPR_2026)
+Ao longo da minha formação na ETE FMC, participei do desenvolvimento de diferentes projetos acadêmicos e práticos, incluindo aplicações web, sistemas embarcados, jogos digitais e atividades de programação. Essas experiências proporcionaram a aplicação dos conhecimentos adquiridos, além do contato com diferentes tecnologias e ferramentas de desenvolvimento.
 
-## 📫 Contato
+## 📫 Entre em contato
 
 <p align="center">
-  <a href="mailto:SEU_EMAIL">
+  <a href="mailto:carolinerosa2509@gmail.com">
     <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="SEU_LINKEDIN">
+  <a href="https://www.linkedin.com/in/caroline-rosa-2k26">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/CarolRosa25">
