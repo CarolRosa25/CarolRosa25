@@ -80,7 +80,7 @@ Sistema completo de **detecção e alerta de incêndio em tempo real**: sensores
 | **Jogos Digitais** | Desenvolvimento de jogos com lógica de interação e mecânicas próprias | Unity · C# |
 | **Inteligência Artificial** | Classificação de dados com Machine Learning | KNN · Python |
 
-> 💡 *Em breve: links para os repositórios de cada projeto.*
+> *Em breve: links para os repositórios de cada projeto.*
 
 ---
 
