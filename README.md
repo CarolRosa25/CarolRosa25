@@ -1,19 +1,19 @@
 
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=900&size=55&duration=1&pause=999999&color=B57AFF&center=true&vCenter=true&width=750&height=100&lines=CAROLINE+ROSA" alt="Caroline Rosa" />
+<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=700&size=58&duration=1&pause=999999&color=C084FC&center=true&vCenter=true&width=800&height=100&lines=Caroline+Rosa" alt="Caroline Rosa" />
 
-<h3 align="center">DESENVOLVIMENTO DE SISTEMAS</h3>
+<h3 align="center">
+  <samp>DESENVOLVIMENTO DE SISTEMAS</samp>
+  <br/>
+  <sub>SOFTWARE DEVELOPMENT</sub>
+</h3>
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/TECHNOLOGY-INNOVATION-8A2BE2?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
 </div>
-
----
-
 
 ---
 
