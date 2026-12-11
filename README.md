@@ -86,7 +86,7 @@ Sistema completo de **detecção e alerta de incêndio em tempo real**: sensores
 
 ## 🎯 Objetivos
 
-Construí uma base sólida em **programação, sistemas embarcados, APIs, banco de dados e IA**, e agora quero me fortalecer cada vez mais em **desenvolvimento de software**: arquitetura de sistemas, back-end, boas práticas de código e engenharia de software, aprofundando esse caminho na graduação em **Engenharia de Software pelo Inatel**.
+Construí uma base sólida em **programação, sistemas embarcados, APIs, banco de dados Ao longo da minha formação, construí uma base de conhecimentos em programação, sistemas embarcados, inteligência artificial, APIs e bancos de dados. Atualmente, busco aprofundar minhas habilidades em **Desenvolvimento de Software**, expandindo meus conhecimentos em arquitetura de sistemas, desenvolvimento back-end, boas práticas de programação e construção de soluções tecnológicas. Tenho como objetivo evoluir continuamente, aprimorar minha capacidade técnica e desenvolver aplicações cada vez mais eficientes, funcionais e inovadoras.
 
 ---
 
